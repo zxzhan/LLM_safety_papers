@@ -33,10 +33,8 @@ Across the three venues, the papers span the full LLM-safety landscape, includin
 ├── ICML_2026.md       # ICML 2026 — 156 papers
 ├── ACL_2026.md        # ACL 2026 (Main) — 127 papers
 ├── ICLR_2026.md       # ICLR 2026 — 124 papers
-└── CN/                # original Chinese-language versions of the three lists
+└── CN/                # Chinese-language versions of the three lists
     ├── ICML_2026.md
     ├── ACL_2026.md
     └── ICLR_2026.md
 ```
-
-The English files in the root are translations of the Chinese source lists under [CN/](CN/); the content (papers, links, summaries) is identical.
